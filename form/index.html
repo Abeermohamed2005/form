@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+    <html>
+
+    <head>
+        
+        <title>Personal Data></title>
+    
+    </head>
+    
+    <body>
+        
+        <form>
+            
+            <fieldset style="background-color: rgb(152, 3, 3);" >
+                <legend style=" color: black ; background-color: rgb(75, 111, 183); padding: 5px; ">Personal Data</legend>
+    
+                <br>
+                <br>
+    
+                <fieldset style="background-color: darkgoldenrod;" >
+                    <legend style="color: black ; background-color: rgb(115, 147, 207); padding: 30px 9px;">Your Name</legend>
+                    <br>
+                    <label for="fname">First name:</label>
+                    <br>
+                    <input type="text" id="fname" name="fname" placeholder="e.x abeer" required min="3" max="15">
+                    <br>
+                    <label for="lname">Last name:</label>
+                    <br>
+                    <input type="text" id="lname" name="lname" placeholder="e.x mohamed" required min="3" max="15">
+                    
+                </fieldset>
+    
+              <br>
+              <br>
+              <br>
+              <br>
+    
+                <label style="display: block; float: left; width: 120px;" for="urphone">Your Phone:</label>
+                <input type="number" id="urphone" name="phone"  required maxlength="12">
+                <br>
+    
+                <label style="display:block ; float: left; width: 120px;" for="uremail">Email:</label>
+                <input type="email" id="uremail" name="Email"  required >
+                <br>
+    
+                <label style="display: block; float: left; width: 120px;" for="upass">Password</label>
+                <input id="upass" name="urpassword" type="password" required min="8" max="50">
+                <br>
+    
+                <label style="display: block; float: left; width: 120px;" for="urreturnpass" >re- password</label>
+                <input id="urreturnpass" name="urpassword" type="password" required min="8" max="50">
+              
+                <br>
+                <br>
+                <br>
+                <br>
+    
+                <input type="radio"  name="Gender" value="male" checked >
+                <label for="Gender">Male</label>
+              
+                <br>
+                <input type="radio" name="Gender" value="Female">
+                <label for="Gender">Female</label>
+                <br>
+                <br>
+                <br>
+                <br>
+    
+                <input type="checkbox" id="Student" name="Case Study" value="Student" >
+                <label for="Graduated"> Student</label>
+                <br>
+    
+                <input type="checkbox" id="Graduated" name="Case Study" value="Graduated">                                   
+                <label for="Graduated"> Graduated</label>
+                <br>
+                <br> 
+                <br>
+                <select name="university" id="university">
+                <optgroup label="Egy Universities">
+                <option value="Ain shams uni">Al-mansoura</option>
+                </optgroup>
+                <optgroup label="Uk Universities">
+                <option value="Oxford uni">Oxford uni</option>
+                <option value="Bristol uni">Bristol uni</option>
+                </optgroup>
+                <optgroup label="German Universities">
+                <option value="Hamburg uni">Hamburg uni</option>
+                <option value="Technical uni ">Technical uni </option>
+                <option value="RWTH uni ">RWTH uni </option>
+                </optgroup>
+                </select>
+    
+              <br>
+              <br>
+              <br>
+    
+              <button style="background-color: black; color: white;" type="submit">Submit</button>
+            </fieldset>
+           
+          </form>
+    
+    </body>
